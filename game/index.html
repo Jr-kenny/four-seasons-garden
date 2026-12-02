@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Four Seasons Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell">
+    <header id="top-bar">
+      <div id="title-block">
+        <h1>Four Seasons Garden</h1>
+        <p id="subtitle-line">Plant for the season in front of you, not the one behind you.</p>
+      </div>
+      <div id="status-strip">
+        <span id="coin-readout">Coins 0</span>
+        <span id="day-readout">Spring day 1</span>
+        <span id="weather-readout">Sun</span>
+        <button id="end-day-button" type="button">End day</button>
+      </div>
+    </header>
+    <section id="layout-grid">
+      <aside id="left-panel" class="panel-stack">
+        <section id="inventory-panel" class="panel-card">
+          <h2>Seed pouch</h2>
+          <div id="seed-inventory"></div>
+          <h2>Harvest crate</h2>
+          <div id="harvest-inventory"></div>
+          <button id="sell-harvest-button" type="button">Sell crate</button>
+        </section>
+        <section id="shop-panel" class="panel-card">
+          <h2>Seed shop</h2>
+          <div id="seed-shop"></div>
+        </section>
+      </aside>
+      <section id="garden-panel">
+        <canvas id="garden-canvas" width="720" height="560" aria-label="Garden beds"></canvas>
+        <div id="message-bar">Choose a tool, then tend a bed.</div>
+      </section>
+      <aside id="right-panel" class="panel-stack">
+        <section id="calendar-panel" class="panel-card">
+          <h2>Season calendar</h2>
+          <div id="season-tabs"></div>
+          <div id="calendar-grid"></div>
+          <div id="forecast-line"></div>
+        </section>
+        <section id="tools-panel" class="panel-card">
+          <h2>Tools in hand</h2>
+          <div id="tool-buttons"></div>
+          <div id="selected-line"></div>
+        </section>
+        <section id="orders-panel" class="panel-card">
+          <h2>Delivery orders</h2>
+          <div id="order-list"></div>
+        </section>
+        <section id="summary-panel" class="panel-card">
+          <h2>Day notes</h2>
+          <div id="day-summary"></div>
+        </section>
+      </aside>
+    </section>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
